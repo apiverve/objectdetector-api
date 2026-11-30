@@ -1,6 +1,6 @@
 name: apiverve_objectdetector
 description: "Object Detector finds the objects in an image, from people, cars and traffic lights to dogs, laptops and cups, and returns each one's label, a numeric confidence and its bounding box in pixels and as fractions of the image, plus a count per label. Filter by minimum confidence or by the labels you care about."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/objectdetector?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/objectdetector-api/tree/main/dart
 
