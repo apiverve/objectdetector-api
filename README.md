@@ -60,7 +60,7 @@ callObjectDetectorAPI();
 curl -X POST "https://api.apiverve.com/v1/objectdetector" \
   -H "x-api-key: YOUR_API_KEY_HERE" \
   -F "image=@/path/to/your-file"
-# Accepted formats: .jpg, .jpeg, .png, .gif, .webp (max 10MB)
+# Accepted formats: .jpg, .jpeg, .png, .gif, .webp, .heic, .heif (max 10MB)
 ```
 
 **Get your API key:** [https://apiverve.com](https://apiverve.com)

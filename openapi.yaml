@@ -152,13 +152,15 @@ paths:
                   format: binary
                   description: >-
                     File to upload (accepted: .jpg, .jpeg, .png, .gif, .webp,
-                    max 10MB)
+                    .heic, .heif, max 10MB)
                   x-acceptedTypes:
                     - .jpg
                     - .jpeg
                     - .png
                     - .gif
                     - .webp
+                    - .heic
+                    - .heif
                   x-maxSizeMB: 10
 components:
   securitySchemes:
